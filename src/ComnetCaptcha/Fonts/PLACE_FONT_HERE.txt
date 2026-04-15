@@ -1,0 +1,12 @@
+Place your Arial.ttf (or any TTF font) here.
+
+This file is embedded as a resource at build time, so the package works
+on Linux Docker containers without any system fonts installed.
+
+If you are publishing this package to NuGet, ensure you have the legal
+right to redistribute the font you place here. Free alternatives include:
+  - Liberation Sans (metrically compatible with Arial, Apache 2.0 license)
+  - Noto Sans (Google, OFL license)
+
+The embedded font resource name is:
+  ComnetCaptcha.Fonts.Arial.ttf
